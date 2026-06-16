@@ -1,0 +1,52 @@
+==========================================================
+  ECO-QUEST: SAVING SENDAWAR
+  Game Pembelajaran Bahasa Inggris - Environmental Issues
+  Kelas 11 - SMA Negeri 4 Sendawar
+==========================================================
+
+CARA MEMBUKA
+------------
+1. Ekstrak SEMUA isi file ZIP ini ke satu folder.
+2. Klik dua kali file "index.html".
+3. Game terbuka di browser (paling bagus pakai Google Chrome).
+4. Klik tombol START, lalu klik titik (node) nomor 1 untuk mulai.
+
+PENTING
+-------
+- Jangan pindahkan index.html keluar dari folder. File ini butuh
+  folder "assets" yang ada di sebelahnya.
+- Game ini 100% OFFLINE. Tidak butuh internet sama sekali.
+  (Font, gambar, suara, semua sudah menyatu di dalam paket.)
+- Suara/musik baru aktif SETELAH klik START (aturan browser).
+- Background pakai peta animasi asli (Peta 11 = Kota & Kubah,
+  Peta 10 = Studio Kreatif). Klik tombol PETA (ikon lapis) di pojok
+  kanan atas untuk ganti background. Pilihan tersimpan otomatis.
+
+TOMBOL DI POJOK KANAN ATAS
+--------------------------
+  [lapis] = ganti peta (Peta 11 <-> Peta 10)
+  [suara] = nyalakan/matikan musik & efek
+  [putar] = reset progres
+  [layar] = mode layar penuh (fullscreen)
+
+ISI GAME (6 STAGE)
+------------------
+1. Mission Briefing   - presentasi materi (tanpa bintang)
+2. Cause & Effect Lab - drag the words (8 kalimat)
+3. Myth Buster        - True/False (3 klaim)
+4. Vocabulary Vault   - memory matching (6 pasang)
+5. Solution Strategist- pilihan ganda (5 soal)
+6. Mission Complete   - refleksi + Type 1 conditional
+
+Total: 6 stage, 5 bintang. Progres otomatis tersimpan di browser.
+Titik berdenyut = stage yang sedang bisa dimainkan.
+Titik gembok = masih terkunci (selesaikan stage sebelumnya dulu).
+
+UNTUK GURU
+----------
+- Reset progres: klik tombol restart (ikon putar) di pojok kanan atas.
+- Cocok diproyeksikan ke layar kelas atau dimainkan per-HP siswa.
+- Bisa di-upload ke GitHub Pages / web sekolah (upload seluruh folder).
+
+Dibuat dengan semangat untuk Sendawar. Selamat mengajar!
+==========================================================

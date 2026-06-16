@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>ECO-QUEST: Saving Sendawar — Environmental Issues (Grade 11)</title>
+  <meta name="description" content="Interactive learning game (H5P Game-Map style) for English Environmental Issues, Grade 11 — SMA Negeri 4 Sendawar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%231B998B' d='M5 21c0-6 4-13 14-15 1 8-3 15-11 15-1 0-2 0-3-1l3-5-3 6z'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- Loader / start gate (needed so audio can start on a user gesture) -->
+  <div id="loader">
+    <div class="logo">ECO-QUEST</div>
+    <div class="sub">Saving Sendawar</div>
+    <div class="spin" id="spin"></div>
+    <button id="startBtn">Start the Quest</button>
+    <div class="hint">English · Environmental Issues · Grade 11 — best with sound on 🔊</div>
+  </div>
+
+  <!-- Game stage -->
+  <main id="stage">
+    <div id="mapWrap">
+      <div id="map"></div>
+    </div>
+    <div id="topbar"></div>
+    <div id="banner"></div>
+  </main>
+
+  <!-- Activity modal -->
+  <div id="overlay" role="dialog" aria-modal="true"></div>
+
+  <!-- Victory -->
+  <canvas id="confetti"></canvas>
+  <div id="victory"></div>
+
+  <!-- Toast -->
+  <div id="toast" role="status"></div>
+
+  <!-- Scripts -->
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/audio.js"></script>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/activities.js"></script>
+  <script src="assets/js/game.js"></script>
+  <script>
+    // remove spinner once start button visible (assets ready)
+    window.addEventListener("load", function () {
+      var s = document.getElementById("spin");
+      if (s) s.style.display = "none";
+    });
+  </script>
+</body>
+</html>
